@@ -1,3 +1,3 @@
 - 👋 Hi, I’m @Martin-Neal
 - 👀 I’m interested in C#, Gaming, Walking, 3D Puzzles, Games with Friends.
-- 🌱 I'm experience with C# & Postgresql. Older experience with VBA, (HTML + CSS). And verry far back C, and 68000 assembly.
+- 🌱 I'm experience with C# & Postgresql. Older experience with VBA, (HTML + CSS). And verrrrry far back C, and 68000 assembly.
